@@ -170,7 +170,7 @@
       <span class="arrow">▾</span>
     </div>
     <div class="section-body open">
-      <div class="meta">Son Güncelleme: 14 Kasım 2026 &nbsp;|&nbsp; Yürürlük: 14 Kasım 2026</div>
+      <div class="meta">Son Güncelleme: 17 Kasım 2026 &nbsp;|&nbsp; Yürürlük: 17 Kasım 2026</div>
 
       <div class="child-box">
         🧒 <strong>Önemli Not:</strong> Rüya Masalları çocuklara yönelik bir uygulamadır. Uygulama çocuklardan doğrudan kişisel veri toplamaz; hesap açılmaz, reklam ve izleme yoktur. Masalı kişiselleştirmek için ebeveynin girdiği bilgiler aşağıda açıklandığı şekilde işlenir. Ebeveyn veya vasinin gözetiminde kullanılması tavsiye edilir.
@@ -191,7 +191,7 @@
       <p>Masal oluşturma isteği, geliştiricinin Google Apps Script üzerinde çalışan sunucusu aracılığıyla Google Gemini API'ye iletilir. Bu amaçla şu bilgiler gönderilir:</p>
       <ul>
         <li>Seçilen tema, yaş grubu, masal uzunluğu, masal dili ve masal modu;</li>
-        <li>Karakter adı ile isteğe bağlı olarak girdiğiniz, masalda yer alması istenen kişi, evcil hayvan veya oyuncak adları;</li>
+        <li>Karakter adı, isteğe bağlı olarak girdiğiniz kardeş (ikinci kahraman) adı ile masalda yer alması istenen kişi, evcil hayvan veya oyuncak adları;</li>
         <li>Ebeveyn Kontrolü'nde isteğe bağlı olarak girdiğiniz davranış notu, kullanılmaması istenen kelimeler, oyuncak tarifi ve kahramanın çizimlerdeki görünüşü;</li>
         <li>Bir masalı devam ettirdiğinizde önceki masalın başlığı, kısa özeti ve çocuğun yaptığı seçim.</li>
       </ul>
@@ -199,11 +199,13 @@
       <h4>2.2.1. Cihaz Kimliği ve Günlük Kota</h4>
       <p>Günlük masal hakkını uygulayabilmek için cihazınızın uygulamaya özel Android kimliği (Android ID) masal isteğiyle birlikte sunucumuza gönderilir. Sunucuda yalnızca bu kimliğe bağlı günlük kullanım sayısı tutulur; sayaç bir sonraki gün otomatik olarak silinir. Cihaz kimliği Gemini API'ye veya görsel servisine iletilmez; reklam, profilleme ya da izleme amacıyla kullanılmaz.</p>
       <h4>2.3. Görsel İçerik</h4>
-      <p>Masalın kapak görseli, sayfa görselleri ve boyama sayfası Pollinations.ai servisi aracılığıyla oluşturulur. Bu servise yalnızca çizilecek sahnenin yapay zekâ tarafından yazılmış İngilizce tarifi ve masal teması iletilir. <strong>Çocuğun adı bu tariflerden çıkarılır ve görsel servisine gönderilmez.</strong></p>
+      <p>Masalın kapak görseli, sayfa görselleri ve boyama sayfası Pollinations.ai servisi aracılığıyla oluşturulur. Bu servise yalnızca çizilecek sahnenin yapay zekâ tarafından yazılmış İngilizce tarifi ve masal teması iletilir. <strong>Çocuğun adı (ve varsa kardeşinin adı) bu tariflerden çıkarılır ve görsel servisine gönderilmez.</strong></p>
       <p>Ebeveyn Kontrolü'ndeki "kahramanın çizimlerdeki görünüşü" alanını doldurduysanız (ör. saç rengi, gözlük, kıyafet), çizimlerin birbiriyle tutarlı olması için bu tarif de sahne tarifine eklenir. Bu alan isteğe bağlıdır; uygulama fotoğraf istemez ve yüklemez.</p>
       <p>Görseller cihazınıza indirilir ve cihazda önbelleğe alınır. Her internet bağlantısında olduğu gibi, Google ve Pollinations.ai sunucuları isteği yapan IP adresini teknik olarak görür.</p>
       <h4>2.3.1. QR Kodları</h4>
       <p>Masal paylaşımında kullanılan QR kodları tamamen cihazınızda üretilir. Masal metni, karakter adı veya başka hiçbir veri QR üretimi için herhangi bir sunucuya gönderilmez.</p>
+      <h4>2.3.2. Sesli Okuma, Arka Plan Sesleri ve Ninniler</h4>
+      <p>Sesli okuma cihazınızdaki metin-okuma motoruyla yapılır; okunan kelimenin vurgulanması da cihazda gerçekleşir. Arka plan sesleri, müzikler ve ninniler uygulamanın içinde gömülüdür ve cihazda çalınır. Bu özellikler için geliştiricinin sunucusuna veya üçüncü taraflara hiçbir veri gönderilmez.</p>
       <h4>2.4. Bildirimler</h4>
       <p>Yatma vakti hatırlatma bildirimleri yerel olarak planlanır. Firebase gibi uzak push bildirim servisi kullanılmaz.</p>
       <h4>2.5. Hesap ve Kimlik Bilgisi</h4>
@@ -219,7 +221,7 @@
       <p>Rüya Masalları <strong>reklamsız</strong> bir freemium model kullanır: ücretsiz katman ve premium abonelik.</p>
       <ul>
         <li>Her kullanıcıya günlük <strong>2 ücretsiz masal hakkı</strong> tanınır.</li>
-        <li><strong>Premium üyelik</strong> ile günde 10 masal, Özel Gün Masalı, Boyama Sayfası, TTS (sesli okuma), masal devam ettirme ve tüm özellikler açılır.</li>
+        <li><strong>Premium üyelik</strong> ile günde 10 masal, Özel Gün Masalı, Boyama Sayfası, TTS (sesli okuma), arka plan sesleri ve ninniler, masal devam ettirme ve tüm özellikler açılır.</li>
         <li>Premium planlar: Aylık abonelik ve Yıllık abonelik (otomatik yenilenen) seçeneklerinden oluşur.</li>
         <li>Abonelikler Google Play üzerinden yönetilir. Satın alma, iptal ve iade işlemleri Google Play Fatura politikasına tabidir.</li>
         <li>Abonelik yönetimi için: <strong>play.google.com/store/account/subscriptions</strong></li>
@@ -253,7 +255,7 @@
       <span class="arrow">▾</span>
     </div>
     <div class="section-body">
-      <div class="meta">6698 Sayılı Kişisel Verilerin Korunması Kanunu Uyarınca | Son Güncelleme: 14 Kasım 2026</div>
+      <div class="meta">6698 Sayılı Kişisel Verilerin Korunması Kanunu Uyarınca | Son Güncelleme: 17 Kasım 2026</div>
 
       <h3>Veri Sorumlusu</h3>
       <p><strong>Unvan:</strong> mecinar27 (Bağımsız Geliştirici)<br>
@@ -270,7 +272,7 @@
         </tr>
         <tr>
           <td>Masal İçeriği</td>
-          <td>Tema, yaş grubu, karakter adı; isteğe bağlı olarak masaldaki kişi/oyuncak adları, ebeveyn notları ve kahramanın görünüş tarifi</td>
+          <td>Tema, yaş grubu, karakter adı; isteğe bağlı olarak kardeş adı, masaldaki kişi/oyuncak adları, ebeveyn notları ve kahramanın görünüş tarifi</td>
           <td>Sözleşmenin İfası</td>
           <td>Cihazda – kullanıcı silinceye kadar</td>
         </tr>
@@ -282,7 +284,7 @@
         </tr>
         <tr>
           <td>Görsel İçerik</td>
-          <td>Görseller için sahne tarifi, tema ve isteğe bağlı görünüş tarifi (Pollinations.ai) – çocuğun adı gönderilmez</td>
+          <td>Görseller için sahne tarifi, tema ve isteğe bağlı görünüş tarifi (Pollinations.ai) – çocuğun ve kardeşinin adı gönderilmez</td>
           <td>Sözleşmenin İfası (m.5/2-c); yurt dışına aktarım: Açık Rıza (m.9)</td>
           <td>Pollinations.ai politikasına tabi</td>
         </tr>
@@ -356,7 +358,7 @@
       <span class="arrow">▾</span>
     </div>
     <div class="section-body">
-      <div class="meta">Son Güncelleme: 14 Kasım 2026</div>
+      <div class="meta">Son Güncelleme: 17 Kasım 2026</div>
 
       <h3>1. Taraflar ve Kapsam</h3>
       <p>Bu kullanım şartları, <strong>Rüya Masalları</strong> uygulamasını sunan mecinar27 (Geliştirici) ile uygulamayı kullanan kişi (Kullanıcı/Ebeveyn) arasında geçerlidir. Uygulamayı indirerek bu şartları kabul etmiş sayılırsınız.</p>
@@ -369,7 +371,9 @@
         <li><strong>Masal Kütüphanesi:</strong> Oluşturulan masallar kaydedilebilir, favorilere eklenebilir ve cihazınızda oluşturulan resimli PDF olarak dışa aktarılabilir.</li>
         <li><strong>Sayfa Görselleri:</strong> Masalın sayfaları için sahneye uygun görseller oluşturulur. Ücretsiz görsel servisinin hız sınırı nedeniyle görseller sırayla yüklenir ve her zaman hazır olmayabilir.</li>
         <li><strong>Seçimli Devam:</strong> Masalın sonunda çocuğun yaptığı seçime göre devam masalı oluşturulabilir (Premium).</li>
-        <li><strong>Sesli Okuma (TTS):</strong> Masallar cihazın metin-okuma motoruyla sesli okunabilir (Premium).</li>
+        <li><strong>Kardeş Masalı:</strong> İsteğe bağlı olarak girilen kardeş, masalda ikinci ve eşit kahraman olarak yer alır.</li>
+        <li><strong>Sesli Okuma (TTS):</strong> Masallar cihazın metin-okuma motoruyla sesli okunabilir; okunan kelime ekranda vurgulanır (Premium).</li>
+        <li><strong>Arka Plan Sesleri ve Ninniler:</strong> Doğa sesleri, klasik müzikler, uyku sesleri ve masal bitince çalan ninniler (Premium).</li>
         <li><strong>Boyama Sayfası:</strong> Her masala özel yapay zeka ile boyama sayfası oluşturulabilir (Premium).</li>
       </ul>
 
@@ -415,7 +419,9 @@
       </ul>
       <p>Bildirimler <strong>en geç 48 saat içinde</strong> değerlendirilir; haklı bulunan içerik derhal
       yayından kaldırılır veya güncellenir ve sonuç tarafınıza bildirilir. Kütüphanedeki klasik masallar
-      kamuya mal olmuş eserlerden uyarlanmıştır; yapay zeka ile üretilen masallar ve görseller özgün içeriktir.</p>
+      kamuya mal olmuş eserlerden uyarlanmıştır; yapay zeka ile üretilen masallar ve görseller özgün içeriktir.
+      Arka plan müzikleri kamu malı (Public Domain) veya CC0 lisanslı kayıtlardır (Wikimedia Commons / Musopen);
+      ninniler ve uyku sesleri uygulama için özel olarak üretilmiştir.</p>
 
       <div class="contact-box">
         İletişim: <strong>mecinar27@gmail.com</strong>
@@ -430,7 +436,7 @@
       <span class="arrow">▾</span>
     </div>
     <div class="section-body">
-      <div class="meta">Son Güncelleme: 14 Kasım 2026</div>
+      <div class="meta">Son Güncelleme: 17 Kasım 2026</div>
 
       <h3>Kullanılan Teknolojiler</h3>
       <p>Rüya Masalları analitik izleme, reklam veya kullanıcı profilleme amacıyla herhangi bir SDK kullanmaz. <strong>Reklam gösterilmez, reklam kimliği (AAID) toplanmaz.</strong> Yalnızca içerik üretimi ve abonelik yönetimi için aşağıdaki harici servisler kullanılır.</p>
@@ -439,7 +445,7 @@
       <p>Masal metni üretimi için kullanılır. Gizlilik Politikası'nın 2.2. maddesinde sayılan masal bilgileri, sunucumuz (Google Apps Script) üzerinden Google'a iletilir. Cihaz kimliği Gemini API'ye gönderilmez.</p>
 
       <h4>Harici Servis 2: Pollinations.ai</h4>
-      <p>Masal kapağı, sayfa görselleri ve boyama sayfası üretimi için kullanılır. Sahne tarifi, masal teması ve isteğe bağlı görünüş tarifi iletilir; çocuğun adı gönderilmez.</p>
+      <p>Masal kapağı, sayfa görselleri ve boyama sayfası üretimi için kullanılır. Sahne tarifi, masal teması ve isteğe bağlı görünüş tarifi iletilir; çocuğun ve kardeşinin adı gönderilmez.</p>
 
       <h4>Harici Servis 3: Google Play Billing</h4>
       <p>Premium abonelik (aylık/yıllık, otomatik yenilenen) işlemleri için kullanılır. Ödeme bilgileri yalnızca Google tarafından işlenir; geliştirici ödeme bilgilerine erişemez. Abonelik yönetimi için: play.google.com/store/account/subscriptions</p>
@@ -465,7 +471,7 @@
       <span class="arrow">▾</span>
     </div>
     <div class="section-body">
-      <div class="meta">Son Güncelleme: 14 Kasım 2026</div>
+      <div class="meta">Son Güncelleme: 17 Kasım 2026</div>
 
       <h3>Risk Değerlendirmesi</h3>
       <p>Sunucumuzda masal içeriği veya kişisel bilgi saklanmaz; yalnızca cihaz kimliğine bağlı günlük kullanım sayacı en fazla bir gün tutulur. Diğer tüm veriler cihazda yerel olarak saklanır. Bu nedenle sunucu taraflı veri ihlali riski çok sınırlıdır.</p>
