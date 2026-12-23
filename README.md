@@ -1,12 +1,16 @@
 # Rüya Masalları / Dream Tales: Gizlilik Politikası
 
-Son güncelleme: 17 Kasım 2026
+Son güncelleme: 23 Aralık 2026
 
 - 🇹🇷 Türkçe: https://mecinar27.github.io/ruya-masallari-privacy/
   - KVKK Aydınlatma Metni: https://mecinar27.github.io/ruya-masallari-privacy/#kvkk
   - Açık Rıza Metni: https://mecinar27.github.io/ruya-masallari-privacy/#riza
 - 🇬🇧 English: https://mecinar27.github.io/ruya-masallari-privacy/en.html
   - Explicit Consent: https://mecinar27.github.io/ruya-masallari-privacy/en.html#consent
+
+## 23 Aralık 2026 değişiklikleri
+- Açık rızanın ne zaman sorulduğu netleştirildi: yapay zekâ ile ilk masal veya görsel oluşturulmadan önce.
+- Açık Rıza Metni'nin kapsamı değişmedi (sürüm 1).
 
 ## 17 Kasım 2026 değişiklikleri
 - Kardeş masalı: isteğe bağlı kardeş adı masal üretimi için Gemini'ye iletilir; görsel servisine gönderilmez.
